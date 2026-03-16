@@ -1,0 +1,17 @@
+# Binaries
+proxo-backend
+
+# Local environment variables — never commit the real .env
+.env
+
+# Go test cache
+*.test
+*.out
+
+# Go build artifacts
+/vendor/
+
+# Editor
+.vscode/
+.idea/
+*.swp
